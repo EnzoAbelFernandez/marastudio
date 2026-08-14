@@ -17,7 +17,8 @@
   cursor: pointer;
   transition:
     border-color var(--duration-base) var(--ease-micro),
-    background-color var(--duration-base) var(--ease-micro);
+    background-color var(--duration-base) var(--ease-micro),
+    transform var(--duration-base) var(--ease-micro);
   overflow: hidden;
 }
 
@@ -37,6 +38,11 @@
 
 .magnetic:hover {
   border-color: var(--color-accent-dim);
+}
+
+.magnetic:active {
+  scale: 0.96;
+  transition-duration: 0.1s;
 }
 
 /* ── Size variant: small (Header CTA) ── */
