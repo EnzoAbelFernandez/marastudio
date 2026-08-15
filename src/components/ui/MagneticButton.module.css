@@ -15,10 +15,16 @@
   text-transform: uppercase;
   text-decoration: none;
   cursor: pointer;
+  scale: 1;
   transition:
     border-color var(--duration-base) var(--ease-micro),
-    background-color var(--duration-base) var(--ease-micro);
+    background-color var(--duration-base) var(--ease-micro),
+    scale var(--duration-fast) var(--ease-micro);
   overflow: hidden;
+}
+
+.magnetic:active {
+  scale: 0.97;
 }
 
 .magnetic::before {
