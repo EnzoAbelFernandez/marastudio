@@ -1,4 +1,6 @@
 .magnetic {
+  --x: 50%;
+  --y: 50%;
   position: relative;
   display: inline-flex;
   align-items: center;
@@ -17,7 +19,8 @@
   cursor: pointer;
   transition:
     border-color var(--duration-base) var(--ease-micro),
-    background-color var(--duration-base) var(--ease-micro);
+    background-color var(--duration-base) var(--ease-micro),
+    scale 0.2s var(--ease-micro);
   overflow: hidden;
 }
 
@@ -26,7 +29,11 @@
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  background: var(--color-glow);
+  background: radial-gradient(
+    circle 80px at var(--x) var(--y),
+    var(--color-glow-strong),
+    transparent 100%
+  );
   opacity: 0;
   transition: opacity var(--duration-base) var(--ease-micro);
 }
@@ -37,6 +44,10 @@
 
 .magnetic:hover {
   border-color: var(--color-accent-dim);
+}
+
+.magnetic:active {
+  scale: 0.98;
 }
 
 /* ── Size variant: small (Header CTA) ── */

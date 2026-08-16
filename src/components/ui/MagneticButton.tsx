@@ -50,6 +50,10 @@ export function MagneticButton({
       const deltaX = e.clientX - (bounds.left + bounds.width / 2);
       const deltaY = e.clientY - (bounds.top + bounds.height / 2);
 
+      // Update CSS variables for the spotlight glow effect
+      buttonRef.current.style.setProperty('--x', `${e.clientX - bounds.left}px`);
+      buttonRef.current.style.setProperty('--y', `${e.clientY - bounds.top}px`);
+
       gsap.to(innerRef.current, {
         x: deltaX * strength,
         y: deltaY * strength,
