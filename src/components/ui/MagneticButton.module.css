@@ -17,8 +17,13 @@
   cursor: pointer;
   transition:
     border-color var(--duration-base) var(--ease-micro),
-    background-color var(--duration-base) var(--ease-micro);
+    background-color var(--duration-base) var(--ease-micro),
+    scale var(--duration-fast) var(--ease-micro);
   overflow: hidden;
+}
+
+.magnetic:active {
+  scale: 0.98;
 }
 
 .magnetic::before {
