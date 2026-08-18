@@ -1,0 +1,1 @@
+Learned to apply transform: scaleX over width for underline animations to avoid reflow, and use the scale property independently for tactile :active states to prevent overriding existing hover transforms.
