@@ -39,6 +39,10 @@
   border-color: var(--color-accent-dim);
 }
 
+.magnetic:active {
+  scale: 0.96;
+}
+
 /* ── Size variant: small (Header CTA) ── */
 .sm {
   padding: 0.6rem 1.5rem;

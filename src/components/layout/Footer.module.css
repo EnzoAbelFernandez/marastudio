@@ -204,6 +204,10 @@
   transform: translate(4px, -4px);
 }
 
+.contactCard:active {
+  scale: 0.98;
+}
+
 /* ── Bottom Bar ── */
 .bottom {
   display: flex;
